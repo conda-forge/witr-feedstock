@@ -1,6 +1,6 @@
 context:
   name: witr
-  version: "0.3.4"
+  version: "0.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/pranshuparmar/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5f5d275b39054c7e879749e5d411bb4cf7ac50e023fd4f8890d69ce7085bc83f
+  sha256: 0a98457a4664b6c7e1b036ca9ebd3c8e33c282460eb5c07daa8524f2fb1ad840
   target_directory: src
 
 build:
